@@ -1,0 +1,30 @@
+{
+  "latitude": 31.23,
+  "lookupSource": "coordinates",
+  "longitude": 121.47,
+  "localityLanguageRequested": "zh",
+  "continent": "亚洲",
+  "continentCode": "AS",
+  "countryName": "中华人民共和国",
+  "countryCode": "CN",
+  "principalSubdivision": "上海市",
+  "principalSubdivisionCode": "CN-SH",
+  "city": "上海市",
+  "locality": "黃浦區",
+  "postcode": "200003",
+  "plusCode": "8Q336FJC+22",
+  "localityInfo": {
+    "administrative": [
+      {"name": "中华人民共和国", "description": "东亚国家", "isoName": "China", "order": 3, "adminLevel": 2, "isoCode": "CN", "wikidataId": "Q148", "geonameId": 1814991},
+      {"name": "上海市", "description": "中華人民共和國直轄市", "isoName": "Shanghai Shi", "order": 5, "adminLevel": 4, "isoCode": "CN-SH", "wikidataId": "Q8686", "geonameId": 1796236, "chinaAdminCode": "31"},
+      {"name": "上海市", "description": "中華人民共和國直轄市", "order": 6, "adminLevel": 4, "wikidataId": "Q8686", "geonameId": 1796236, "chinaAdminCode": "31"},
+      {"name": "黃浦區", "description": "中国上海市的市辖区", "order": 8, "adminLevel": 6, "wikidataId": "Q660185", "geonameId": 8307452, "chinaAdminCode": "31 01 01"}
+    ],
+    "informative": [
+      {"name": "亚洲", "description": "地球上面積最大、人口最多的大洲", "isoName": "Asia", "order": 1, "isoCode": "AS", "wikidataId": "Q48", "geonameId": 6255147},
+      {"name": "Asia/Shanghai", "description": "时区", "order": 2},
+      {"name": "200003", "description": "郵政編碼", "order": 4},
+      {"name": "上海中心城区", "order": 7}
+    ]
+  }
+}

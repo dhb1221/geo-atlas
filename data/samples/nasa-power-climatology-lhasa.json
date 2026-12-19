@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "geometry": {"type": "Point", "coordinates": [91.1, 29.65, 4316.71]},
+  "properties": {
+    "parameter": {
+      "PRECTOTCORR": {"JAN": 0.03, "FEB": 0.06, "MAR": 0.12, "APR": 0.32, "MAY": 1.09, "JUN": 2.7, "JUL": 4.73, "AUG": 3.84, "SEP": 1.75, "OCT": 0.31, "NOV": 0.04, "DEC": 0.03, "ANN": 1.26},
+      "T2M": {"JAN": -5.47, "FEB": -2.72, "MAR": 0.73, "APR": 4.6, "MAY": 8.7, "JUN": 12.22, "JUL": 12.27, "AUG": 11.34, "SEP": 9.3, "OCT": 4.57, "NOV": 0.23, "DEC": -3.35, "ANN": 4.4}
+    },
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Climatology Climatologies",
+      "api": {"version": "v2.10.2", "name": "POWER Climatology API"},
+      "sources": ["MERRA2"],
+      "fill_value": -999.0,
+      "time_standard": "LST",
+      "range": "25-year Meteorological and Solar Monthly & Annual Climatologies (January 2001 - December 2025)"
+    },
+    "messages": ["The requested parameters are retrieved from a pre-computed climatological period (January 2001 - December 2025)"],
+    "parameters": {
+      "PRECTOTCORR": {"units": "mm/day", "longname": "Precipitation Corrected"},
+      "T2M": {"units": "C", "longname": "Temperature at 2 Meters"}
+    },
+    "times": {"data": 0.084, "process": 0.02}
+  }
+}

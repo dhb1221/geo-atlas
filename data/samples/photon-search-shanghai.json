@@ -1,0 +1,10 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type": "Feature", "properties": {"osm_type": "R", "osm_id": 913067, "osm_key": "place", "osm_value": "state", "type": "state", "name": "Shanghai", "country": "China", "countrycode": "CN", "extra": {"admin_level": "4"}, "extent": [120.8508584, 31.8720185, 123.225706, 30.6693672]}, "geometry": {"type": "Point", "coordinates": [121.4700152, 31.2312707]}},
+    {"type": "Feature", "properties": {"osm_type": "N", "osm_id": 7161749775, "osm_key": "railway", "osm_value": "station", "type": "house", "name": "Shanghai", "street": "Shanghai Railway Station South Square", "district": "Tianmu Xilu", "city": "Jing'an", "state": "Shanghai", "country": "China", "postcode": "200070", "countrycode": "CN"}, "geometry": {"type": "Point", "coordinates": [121.4511645, 31.2515568]}},
+    {"type": "Feature", "properties": {"osm_type": "W", "osm_id": 1286524267, "osm_key": "landuse", "osm_value": "commercial", "type": "locality", "name": "上海联想创新科技园", "district": "Zhangjiang", "city": "Pudong", "state": "Shanghai", "country": "China", "countrycode": "CN", "extent": [121.5806119, 31.205667, 121.5820139, 31.2038962]}, "geometry": {"type": "Point", "coordinates": [121.5813305, 31.2046185]}},
+    {"type": "Feature", "properties": {"osm_type": "W", "osm_id": 144183801, "osm_key": "amenity", "osm_value": "university", "type": "house", "housenumber": "1954", "name": "Shanghai Jiao Tong University (Xuhui Campus)", "street": "Huashan Road", "locality": "徐家汇", "district": "Xujiahui", "city": "Xuhui", "state": "Shanghai", "country": "China", "postcode": "200030", "countrycode": "CN", "extent": [121.42389, 31.2034691, 121.4320796, 31.1982856]}, "geometry": {"type": "Point", "coordinates": [121.4283949, 31.2008911]}},
+    {"type": "Feature", "properties": {"osm_type": "N", "osm_id": 778910398, "osm_key": "place", "osm_value": "city", "type": "district", "name": "Shanghai", "city": "Huangpu", "state": "Shanghai", "country": "China", "postcode": "200001", "countrycode": "CN"}, "geometry": {"type": "Point", "coordinates": [121.4691024, 31.2323437]}}
+  ]
+}

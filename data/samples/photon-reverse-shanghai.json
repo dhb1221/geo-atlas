@@ -1,0 +1,7 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type": "Feature", "properties": {"osm_type": "W", "osm_id": 178801538, "osm_key": "landuse", "osm_value": "commercial", "type": "locality", "name": "Dmall", "district": "Nanjing Donglu", "city": "Huangpu", "state": "Shanghai", "country": "China", "countrycode": "CN", "extent": [121.4694199, 31.2295079, 121.4699772, 31.2293033]}, "geometry": {"type": "Point", "coordinates": [121.4696986, 31.2294056]}},
+    {"type": "Feature", "properties": {"osm_type": "N", "osm_id": 12379457644, "osm_key": "highway", "osm_value": "bus_stop", "type": "house", "name": "上海博物馆", "street": "Wusheng Road", "locality": "Jiangyin", "district": "Nanjing Donglu", "city": "Huangpu", "state": "Shanghai", "country": "China", "postcode": "200001", "countrycode": "CN"}, "geometry": {"type": "Point", "coordinates": [121.4704904, 31.2294835]}}
+  ]
+}

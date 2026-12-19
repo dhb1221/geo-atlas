@@ -1,0 +1,8 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type": "Feature", "properties": {"osm_type": "R", "osm_id": 5673960, "osm_key": "place", "osm_value": "city", "type": "district", "name": "Shahe", "city": "Xingtai", "state": "Hebei Province", "country": "China", "postcode": "054100", "countrycode": "CN", "extra": {"admin_level": "6"}, "extent": [113.8571386, 37.0489519, 114.6652528, 36.8295761]}, "geometry": {"type": "Point", "coordinates": [114.5112915, 36.8616265]}},
+    {"type": "Feature", "properties": {"osm_type": "N", "osm_id": 8015997051, "osm_key": "railway", "osm_value": "station", "type": "house", "name": "Shaheshi", "street": "广阳街", "district": "Dalian", "city": "Xingtai", "state": "Hebei Province", "country": "China", "postcode": "054100", "countrycode": "CN"}, "geometry": {"type": "Point", "coordinates": [114.491162, 36.8607508]}},
+    {"type": "Feature", "properties": {"osm_type": "W", "osm_id": 587065481, "osm_key": "building", "osm_value": "train_station", "type": "house", "name": "Shaheshi", "street": "广阳街", "district": "Dalian", "city": "Xingtai", "state": "Hebei Province", "country": "China", "postcode": "054100", "countrycode": "CN", "extent": [114.4914463, 36.8611319, 114.4916365, 36.8604392]}, "geometry": {"type": "Point", "coordinates": [114.4915415, 36.8607584]}}
+  ]
+}

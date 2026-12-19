@@ -1,0 +1,321 @@
+{
+  "layers_js": "data/layers.js",
+  "structure_ok": true,
+  "caps_ok": true,
+  "gibs_overlays": 22,
+  "worldbank_overlays": 15,
+  "network": {
+    "overlays": {
+      "air-temp": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MERRA2_2m_Air_Temperature_Monthly/default/2026-10-01/GoogleMapsCompatible_Level6/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 16019,
+        "error": ""
+      },
+      "precip": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MERRA2_Precipitation_Bias_Corrected_Monthly/default/2026-10-01/GoogleMapsCompatible_Level6/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 21427,
+        "error": ""
+      },
+      "precip-daily": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/IMERG_Precipitation_Rate/default/2026-12-18/GoogleMapsCompatible_Level6/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 7240,
+        "error": ""
+      },
+      "aerosol": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MERRA2_Aerosol_Optical_Depth_Analysis_Monthly/default/2026-10-01/GoogleMapsCompatible_Level6/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 16636,
+        "error": ""
+      },
+      "co2": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/OCO-2_Carbon_Dioxide_Total_Column_Average/default/2026-07-28/GoogleMapsCompatible_Level8/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 1695,
+        "error": ""
+      },
+      "cloud-cover": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Terra_Cloud_Fraction_Day/default/2026-12-01/GoogleMapsCompatible_Level6/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 17829,
+        "error": ""
+      },
+      "ndvi": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Terra_L3_NDVI_Monthly/default/2026-11-01/GoogleMapsCompatible_Level7/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 20729,
+        "error": ""
+      },
+      "truecolor": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_NOAA20_CorrectedReflectance_TrueColor/default/2026-12-18/GoogleMapsCompatible_Level9/1/0/1.jpg",
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 10865,
+        "error": ""
+      },
+      "land-surface-temp": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Terra_L3_Land_Surface_Temp_Monthly_Day/default/2026-11-01/GoogleMapsCompatible_Level6/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 22339,
+        "error": ""
+      },
+      "snow-cover": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Terra_L3_Snow_Cover_Monthly_Average_Pct/default/2026-11-01/GoogleMapsCompatible_Level6/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 13504,
+        "error": ""
+      },
+      "land-cover": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Combined_L3_IGBP_Land_Cover_Type_Annual/default/2024-01-01/GoogleMapsCompatible_Level8/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 10869,
+        "error": ""
+      },
+      "soil-moisture": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/SMAP_L3_Passive_Day_Soil_Moisture/default/2026-12-16/GoogleMapsCompatible_Level6/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 4850,
+        "error": ""
+      },
+      "built-up": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/Landsat_Human_Built-up_And_Settlement_Extent/default/default/GoogleMapsCompatible_Level12/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 3262,
+        "error": ""
+      },
+      "shaded-relief": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Color_Shaded_Relief/default/default/GoogleMapsCompatible_Level12/1/0/1.jpg",
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 6864,
+        "error": ""
+      },
+      "sst": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/GHRSST_L4_MUR_Sea_Surface_Temperature/default/2026-12-17/GoogleMapsCompatible_Level7/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 17840,
+        "error": ""
+      },
+      "sea-ice": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/GHRSST_L4_MUR_Sea_Ice_Concentration/default/2026-12-17/GoogleMapsCompatible_Level7/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 6060,
+        "error": ""
+      },
+      "sea-salinity": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/SMAP_L3_Sea_Surface_Salinity_CAP_Monthly/default/2026-09-01/GoogleMapsCompatible_Level6/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 15391,
+        "error": ""
+      },
+      "chlorophyll": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/OCI_PACE_Chlorophyll_a/default/2026-12-18/GoogleMapsCompatible_Level7/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 8506,
+        "error": ""
+      },
+      "night-lights": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_Black_Marble/default/default/GoogleMapsCompatible_Level8/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 51522,
+        "error": ""
+      },
+      "population": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/GPW_Population_Density_2020/default/default/GoogleMapsCompatible_Level7/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 11937,
+        "error": ""
+      },
+      "flood": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Combined_Flood_1-Day/default/2026-12-16/GoogleMapsCompatible_Level9/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 3628,
+        "error": ""
+      },
+      "drought": {
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/NDH_Drought_Hazard_Frequency_Distribution_1980-2000/default/default/GoogleMapsCompatible_Level7/1/0/1.png",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 2816,
+        "error": ""
+      }
+    },
+    "bases": {
+      "street": {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/1/0/1",
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 21349,
+        "error": "",
+        "body": null
+      },
+      "satellite": {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/1/0/1",
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 14511,
+        "error": "",
+        "body": null
+      },
+      "topo": {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/1/0/1",
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 15777,
+        "error": "",
+        "body": null
+      },
+      "light": {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/1/0/1",
+        "status": 200,
+        "content_type": "image/jpeg",
+        "bytes": 6678,
+        "error": "",
+        "body": null
+      }
+    },
+    "labels": {
+      "light": {
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/3/2/4",
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 5784,
+        "error": "",
+        "body": null
+      }
+    },
+    "features": {
+      "usgs-quakes": {
+        "status": 200,
+        "ok": true,
+        "message": "HTTP 200, JSON 可解析, features=46"
+      }
+    },
+    "domains": [
+      {
+        "id": "air-temp",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/MERRA2_2m_Air_Temperature_Monthly/default/GoogleMapsCompatible_Level6/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 1980-01-01 ~ 2026-10-01 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "precip",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/MERRA2_Precipitation_Bias_Corrected_Monthly/default/GoogleMapsCompatible_Level6/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 1980-01-01 ~ 2026-10-01 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "precip-daily",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/IMERG_Precipitation_Rate/default/GoogleMapsCompatible_Level6/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 2000-06-01 ~ 2026-12-18 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "aerosol",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/MERRA2_Aerosol_Optical_Depth_Analysis_Monthly/default/GoogleMapsCompatible_Level6/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 1980-01-01 ~ 2026-10-01 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "co2",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/OCO-2_Carbon_Dioxide_Total_Column_Average/default/GoogleMapsCompatible_Level8/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 2014-09-06 ~ 2026-07-28 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "cloud-cover",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/MODIS_Terra_Cloud_Fraction_Day/default/GoogleMapsCompatible_Level6/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 2000-02-24 ~ 2026-12-02 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "ndvi",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/MODIS_Terra_L3_NDVI_Monthly/default/GoogleMapsCompatible_Level7/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 2000-03-01 ~ 2026-11-01 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "truecolor",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/VIIRS_NOAA20_CorrectedReflectance_TrueColor/default/GoogleMapsCompatible_Level9/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 2018-01-05 ~ 2026-12-19 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "land-surface-temp",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/MODIS_Terra_L3_Land_Surface_Temp_Monthly_Day/default/GoogleMapsCompatible_Level6/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 2000-03-01 ~ 2026-11-01 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "snow-cover",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/MODIS_Terra_L3_Snow_Cover_Monthly_Average_Pct/default/GoogleMapsCompatible_Level6/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 2000-03-01 ~ 2026-11-01 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "land-cover",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/MODIS_Combined_L3_IGBP_Land_Cover_Type_Annual/default/GoogleMapsCompatible_Level8/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 2001-01-01 ~ 2024-01-01 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "soil-moisture",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/SMAP_L3_Passive_Day_Soil_Moisture/default/GoogleMapsCompatible_Level6/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 2015-03-31 ~ 2026-12-16 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "sst",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/GHRSST_L4_MUR_Sea_Surface_Temperature/default/GoogleMapsCompatible_Level7/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 2002-06-01 ~ 2026-12-18 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "sea-ice",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/GHRSST_L4_MUR_Sea_Ice_Concentration/default/GoogleMapsCompatible_Level7/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 2002-06-01 ~ 2026-12-18 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "sea-salinity",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/SMAP_L3_Sea_Surface_Salinity_CAP_Monthly/default/GoogleMapsCompatible_Level6/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 2015-04-01 ~ 2026-09-01 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "chlorophyll",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/OCI_PACE_Chlorophyll_a/default/GoogleMapsCompatible_Level7/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 2024-02-25 ~ 2026-12-18 与 timeRange/defaultTime 一致"
+      },
+      {
+        "id": "flood",
+        "url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/MODIS_Combined_Flood_1-Day/default/GoogleMapsCompatible_Level9/all/all.xml",
+        "ok": true,
+        "message": "Domain 首尾 2021-01-01 ~ 2026-12-16 与 timeRange/defaultTime 一致"
+      }
+    ],
+    "errors": []
+  }
+}
