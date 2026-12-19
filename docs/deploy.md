@@ -1,12 +1,12 @@
 # 部署到 GitHub Pages
 
-> 本文只是操作说明，**不代表已经上传**。本项目尚未创建 GitHub 仓库、未执行 `git push`。第二轮（2026-12-19 人文地理扩充 + 世界银行国家着色图层）的桌面端与手机视口回归、数据校验、图层复核均已完成；必须**先请用户预览并取得明确同意，才能上传 GitHub**，见第 1 步。
+> 发布状态：**已上线（2026-12-19）**。用户本地预览后明确同意上传；仓库 <https://github.com/dhb1221/geo-atlas>（public，`main` 根目录发布），站点 <https://dhb1221.github.io/geo-atlas/>，Pages API 状态 `built`。以下保留完整流程与复核命令，供后续更新使用。
 
 ## 0. 目标形态
 
 - 纯静态站点，无构建步骤；`index.html` 在仓库根目录即可发布。
-- 仓库名暂按 **`geo-atlas`** 规划，最终以用户确认的仓库名为准。
-- 发布地址形如 `https://<用户名>.github.io/geo-atlas/`。
+- 实际仓库：**<https://github.com/dhb1221/geo-atlas>**（public，`main` 分支根目录发布）。
+- 实际发布地址：**<https://dhb1221.github.io/geo-atlas/>**。
 - 所有资源与数据都使用相对路径（如 `assets/app.js`、`data/catalog.js`），因此放在 Pages 的子路径下也能访问。
 - GitHub Free 账号的 Pages 通常要求仓库公开（public）；若用私有仓库或自定义域名，先确认账号套餐与设置。
 
@@ -29,6 +29,7 @@
 - [x] 已清理 `data/catalog2.js`、`docs/catalog-from-transcript.js`、`docs/.catalog-*.txt`、`scripts/__pycache__`；保留 `gibs.xml`、`gibs_ids.txt`、`scripts/layers_caps.txt`、`data/samples/` 作为校验/调研证据，不影响 `data/layers.js`、`data/catalog.js` 等运行时文件。
 - [x] 项目级 LICENSE：当前暂未添加项目级 LICENSE，未编造；上传前请用户决定是否添加许可证，未确认前不添加。
 - [x] 已在仓库根目录放空文件 `.nojekyll`（避免 GitHub Pages 的 Jekyll 处理）。
+- [x] 2026-12-19：已取得用户“上传吧”的明确同意；清理 `scripts/__pycache__` 后初始化 Git（`main`）并提交 `c77aef0`（81 个文件）；创建 public 仓库、推送 `main`，并通过 API 启用 Pages（`main`、`/`）。
 
 ## 3. 在本地初始化 Git 并提交
 
@@ -79,6 +80,8 @@ git push -u origin main
 5. 证书就绪后勾选 **Enforce HTTPS**。
 
 ## 6. 验证发布地址
+
+**本次上线后的自动冒烟（2026-12-19）**：线上首页（446 / 37 / 217 与精选卡片）、`#/catalog` 首屏（24 张卡片、“共 446 张”）、`#/map?layer=wb-urban-share`（37 层、8 个分组、城镇化率画布）、`#/city` 城市索引（12 个快捷城市）均通过；无头 Chromium 控制台错误 0。以下为人工逐项复核清单，未勾选项不代表本次未做自动冒烟。
 
 打开 `https://<用户名>.github.io/geo-atlas/`，逐项检查：
 

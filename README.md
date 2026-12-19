@@ -2,7 +2,9 @@
 
 纯静态中文地理网站：按“自然地理、人文地理、技术形式、综合”四类浏览地图，在 Leaflet 交互地图上叠加 NASA GIBS 遥感专题图层与 15 个世界银行国家背景着色图层，并按城市查看 NASA POWER 多年气候平均（1991–2020 月度聚合，失败时回退气候态）与世界银行国家背景指标。
 
-项目无构建步骤、无后端，所有库与数据都在仓库内；部署目标是 GitHub Pages。
+项目无构建步骤、无后端，所有库与数据都在仓库内；已部署到 GitHub Pages。
+
+**在线站点**：<https://dhb1221.github.io/geo-atlas/> ｜ **源代码**：<https://github.com/dhb1221/geo-atlas>
 
 ## 功能
 
@@ -133,7 +135,7 @@ node scripts/validate_data.js
 
 脚本零依赖，会检查 `data/catalog.js`、`data/layers.js`、`data/worldbank.js`、`data/cities.js`、`data/countries.js` 的存在性、结构、字段、计数、分类/子类覆盖、tier 与层级约束、图层时间域与图例（含世界银行断点/图例）、国家/年份引用、城市行数、国家边界几何体、重复 ISO3 与日期变更线修复环（经度跨度 ≤180°）等；文件缺失或结构错误会以 ERROR 列出并返回非零退出码。若重跑结果与下文不一致，以最新实际输出为准。
 
-**当前验收状态（2026-12-19 第二轮：人文目录扩充 + 世界银行国家着色图层）**：数据校验、图层联网复核、日期变更线渲染修复和针对新图层的桌面/手机回归已完成；**尚未上传 GitHub**。
+**当前验收状态（2026-12-19 第二轮：人文目录扩充 + 世界银行国家着色图层）**：数据校验、图层联网复核、日期变更线渲染修复和针对新图层的桌面/手机回归已完成；**已上线 GitHub Pages**（仓库 `dhb1221/geo-atlas`，页面 <https://dhb1221.github.io/geo-atlas/>）。上线后线上冒烟验证：首页、目录首屏、世界银行城镇化率图层、城市数据加载均通过，控制台错误 0。
 
 - `node scripts/validate_data.js`：结果 PASS，ERROR=0、WARN=1；唯一 WARN 是 6 个经济体的 `capital` 为空（CHI、GIB、HKG、ISR、MAC、PSE）。目录 446 条（自然 135、人文 239、技术 51、综合 21；tier 37/194/215）、World Bank 217 经济体/15 指标、城市 35,906 行、图层 4 个底图 + 37 个专题层（22 GIBS + 15 世界银行）+ 1 个实时要素、国家边界 241 个几何体 + 2 个补充要素、RUS/FJI 的 2 个日期变更线修复几何均通过结构校验。
 - `python3 scripts/verify_layers.py --json docs/layers-check.json`：GIBS overlays 22/22、World Bank overlays 15 个（本地指标，仅结构校验）、bases 4/4、labels 1/1、features 1/1、domains 17/17，EXIT 0。

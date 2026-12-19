@@ -2,6 +2,8 @@
 
 > 记录日期：2026-12-19；**2026-12-19 晚间已同步第二轮扩充（人文地理 + 世界银行国家着色图层）**。路径均相对项目根目录。当前状态：目录以 `data/catalog.js` 的 `meta.total` 为准，**446 条**（自然地理 135、人文地理 239、技术形式 51、综合 21；tier 1/2/3 = 37/194/215；34 个合法子类）；图层 **4 底图 + 37 专题（22 GIBS + 15 世界银行）+ 1 个 USGS 要素**；国家边界 `data/countries.js` **241 几何体 + 2 补充要素**（另有 RUS/FJI 的 `antimeridianFix` 渲染修复几何）；世界银行 **217 国/15 指标/2015–2025**；城市 **35,906 行**。此前“337 条”“340 条”等都是第一轮阶段快照，保留作历史记录。未完成的检查和发布步骤列在“验收清单”，没有把计划写成结果。第二轮文档已按 8.6 节同步，**过程记录以本文件为最新口径**。
 
+> **上线状态（2026-12-19）**：已按用户明确同意上线 GitHub Pages：站点 <https://dhb1221.github.io/geo-atlas/>，仓库 <https://github.com/dhb1221/geo-atlas>；发布与线上冒烟记录见第 9 节。发布前“尚未上传”的表述均属阶段快照。
+
 ## 1. 需求演进
 
 1. 最初需求是整理一批“常用地理地图”，重点在选出适合学习、教学使用的地图与说明。
@@ -152,7 +154,7 @@
 
 ### 8.5 仍未完成 / 待同步
 
-- 尚未上传 GitHub；仍需用户先本地预览并明确同意，之后才创建仓库、推送、开启 Pages、验证 URL。
+- 本小节为发布前状态：当时尚未上传；用户已于 2026-12-19 明确同意，上线记录见第 9 节。项目级 LICENSE 仍未确定。
 - 项目级 LICENSE 仍未确定。
 - 截至 2026-12-19 夜，根 `README.md`、`docs/README.md`、`docs/spec.md`、`docs/data-sources.md`、`docs/deploy.md`、`docs/worldbank-layers.md` 与本文件均已同步第二轮最终状态；`docs/layers-report.md`、`docs/layers-review.md`、`docs/catalog-report.md` 等阶段报告保留当时快照及阶段说明，不冒充当前状态。
 
@@ -163,4 +165,13 @@
 - **前端**：`ensureCountryBoundaries()` 在 `topojson.feature()` 生成并追加 extras 后，按要素 `properties.iso3` 用 `antimeridianFix.geometries` 替换 geometry；只影响浏览器渲染，不修改 TopoJSON 原始数据。
 - **校验**：`scripts/validate_data.js` 增加 `antimeridianFix` 校验：ISO3 存在、类型为 Polygon/MultiPolygon、经纬度范围有效、每个环经度跨度 ≤180°；当前输出 `跨日期变更线渲染修复: 2 个（RUS、FJI）`。实测 `node scripts/validate_data.js` 为 PASS，ERROR 0、WARN 1（仍为 6 个 capital 为空）。
 - **浏览器回归**：桌面世界银行图层（世界银行分组、37 层、图例、弹窗“阿尔及利亚 75.8% / 城镇化率 · 2025 年”、透明度）通过；手机 390×844（图例、抽屉、无横向溢出、焦点归还）通过；RUS/FJI 修复后检查 122 个环全部 ≤180°，无控制台错误；`screenshots/` 下 6 张第二轮截图（desktop-map-wb、desktop-map-wb-popup、desktop-home-wb、mobile-map-wb、mobile-map-wb-layers、mobile-home-wb）已重截，条带消失、无临时加载提示。
-- **文档**：同步更新根 `README.md`、`docs/README.md`、`docs/spec.md`、`docs/data-sources.md`、`docs/worldbank-layers.md` 与本文件；阶段报告保留阶段快照说明。**仍未上传 GitHub，等待用户明确同意；项目级 LICENSE 仍由用户决定。**
+- **文档**：同步更新根 `README.md`、`docs/README.md`、`docs/spec.md`、`docs/data-sources.md`、`docs/worldbank-layers.md` 与本文件；阶段报告保留阶段快照说明。**2026-12-19 晚间用户明确同意后已上传 GitHub 并上线 Pages（见第 9 节）；项目级 LICENSE 仍未添加，由用户决定。**
+
+## 9. 上线记录（2026-12-19）
+
+- **授权**：用户在本地预览后于 2026-12-19 晚间直接回复“上传吧”，明确同意上传 GitHub；项目级 LICENSE 未添加（用户未要求）。
+- **本地仓库**：清理 `scripts/__pycache__` 后在项目根目录初始化 Git（`main`），提交 `c77aef0`（81 个文件，34,162 行插入）；未把任何令牌写入仓库。
+- **仓库与 Pages**：创建公开仓库 <https://github.com/dhb1221/geo-atlas>；推送 `main`；通过 API 启用 GitHub Pages（source branch `main`、path `/`）。站点：<https://dhb1221.github.io/geo-atlas/>。发布前隐私清理：全仓设备路径 `/sdcard/...` 已替换为 `/path/to/geo-atlas` 等占位符，`scripts/verify_layers.py` 的 `layers_js` 输出改为相对路径 `data/layers.js`，同步更新 `docs/layers-check.json`。
+- **发布验证**：首次构建时线上 URL 先返回 404，第四次轮询返回 200（index 27,229 字节，title `寰宇图志 · 全球地理地图图鉴`）；Pages API `status=built`。线上关键资源 `assets/app.js`、`assets/style.css`、`data/catalog.js`、`data/layers.js`、`data/cities.js`、`data/worldbank.js`、`data/countries.js`、`vendor/leaflet.js`、`vendor/echarts.min.js` 均返回 HTTP 200。
+- **线上浏览器冒烟（Chromium 无头，桌面 1280×900）**：首页显示 446 / 37 / 217，精选地图 8 张、精选图层 8 个；目录首屏 24 张卡片、“共 446 张”；`#/map?layer=wb-urban-share` 激活“城镇化率国家着色图”，37 个图层项、8 个分组、地图 canvas 存在；`#/city` 城市索引加载成功（12 个快捷城市）；四步全部通过，控制台错误 0，耗时 32 秒。检查中三个较大文件（cities/countries/echarts）在 20 秒命令行下载里只拿到部分字节但 HTTP 状态为 200；无头浏览器完整加载验证了城市索引与图层资源。
+- **未决**：项目级 LICENSE 仍未添加；后续内容更新仍需先本地预览、再按需推送，GitHub Pages 会随 `main` 自动重建。

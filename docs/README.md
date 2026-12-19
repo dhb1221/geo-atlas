@@ -2,6 +2,11 @@
 
 本目录是「寰宇图志」静态站点的过程、数据口径与质检文档。站点入口是上级目录的 `index.html`，文档内不再重复功能说明（见上级 `README.md`）。
 
+## 在线版本
+
+- 站点：<https://dhb1221.github.io/geo-atlas/>
+- 仓库：<https://github.com/dhb1221/geo-atlas>（public，`main` 根目录发布）
+
 ## 本地预览
 
 在项目根目录执行：
@@ -35,7 +40,7 @@ python3 -m http.server 8000
 - 数据校验：`node scripts/validate_data.js` PASS，ERROR 0、WARN 1（6 个国家的 capital 为空）。
 - 图层复核：`python3 scripts/verify_layers.py --json docs/layers-check.json` EXIT 0；GIBS overlays 22/22、World Bank overlays 15 个（结构校验）、bases 4/4、labels 1/1、features 1/1、domains 17/17。
 - 浏览器验收：Chromium 无头浏览器，桌面 1440×1000、手机 390×844、低高度 844×390；第一轮四视图可用、控制台 0 报错（正常网络）；第二轮针对世界银行国家图层的桌面/手机回归通过（图例、国家弹窗、透明度、手机抽屉、390px 无横向溢出）；RUS/FJI 跨 180° 修复后已复测并重截世界银行图层截图。
-- 发布状态：**未创建 GitHub 仓库、未上传**。必须等用户预览并明确确认后才能上传；项目级 LICENSE 尚未设置，由用户决定。
+- 发布状态：**已上线 GitHub Pages**（2026-12-19 用户明确同意后发布），站点 <https://dhb1221.github.io/geo-atlas/>、仓库 <https://github.com/dhb1221/geo-atlas>；项目级 LICENSE 仍未添加，由用户决定。
 
 ## 文档清单
 
